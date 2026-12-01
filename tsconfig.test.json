@@ -5,3 +5,10 @@
   },
   "exclude": ["node_modules"]
 }
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "exclude": ["node_modules"]
+}
